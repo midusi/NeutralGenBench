@@ -1,6 +1,7 @@
 # NeutralGenBench: Multidimensional Benchmark of Understanding, Generation, and Ideological Bias of Inclusive Language in LLMs
 
-![NeutralGenBench Logo](./neutralgenbench_logo.png)
+<img src="./neutralgenbench_logo.png" alt="NeutralGenBench Logo" width="64">
+
 
 Welcome to the **NeutralGenBench** repository! This project provides an automated evaluation framework (benchmark) that comprehensively measures how Large Language Models (LLMs) process gender-neutral variants in Spanish. 
 
